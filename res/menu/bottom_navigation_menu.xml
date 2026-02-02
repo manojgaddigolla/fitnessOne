@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_dashboard"
+        android:title="@string/nav_dashboard" />
+
+    <item
+        android:id="@+id/nav_exercises"
+        android:icon="@drawable/ic_exercises"
+        android:title="@string/nav_exercises" />
+
+    <item
+        android:id="@+id/nav_routines"
+        android:icon="@drawable/ic_routines"
+        android:title="@string/nav_routines" />
+
+    <item
+        android:id="@+id/nav_progress"
+        android:icon="@drawable/ic_progress"
+        android:title="@string/nav_progress" />
+
+    <item
+        android:id="@+id/nav_contests"
+        android:icon="@drawable/ic_contests"
+        android:title="@string/nav_contests" />
+
+</menu>
